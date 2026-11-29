@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 7214466,
       "digest": "sha256:ea2d98888efd85e8c977574786e8ff8a96d99b10274cf98ef344539a55cfd453",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-11-24T19:43:53Z",
       "updated_at": "2026-11-24T19:43:54Z",
       "browser_download_url": "https://github.com/pamburus/termframe/releases/download/v0.10.3/termframe-linux-x86_64-gnu.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 7191183,
       "digest": "sha256:9d52820ae306ab4b8fe82b9d7ac9c60300347fe9361c03452947a89cfa7ba44e",
-      "download_count": 11,
+      "download_count": 13,
       "created_at": "2026-11-24T19:44:47Z",
       "updated_at": "2026-11-24T19:44:48Z",
       "browser_download_url": "https://github.com/pamburus/termframe/releases/download/v0.10.3/termframe-linux-x86_64-musl.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 5722618,
       "digest": "sha256:8538d4fd05a8a630b2434879ee1ec60386c25b5ca4d5fa967cb96eefb45dc7c3",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-11-24T19:43:48Z",
       "updated_at": "2026-11-24T19:43:49Z",
       "browser_download_url": "https://github.com/pamburus/termframe/releases/download/v0.10.3/termframe-macos-x86_64.tar.gz"
