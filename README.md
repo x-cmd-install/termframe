@@ -14,12 +14,12 @@ x install termframe
 
 ## Code insight
 
-Total: **36,046** lines of code across **993** files in the top 5 languages.
+Total: **36,050** lines of code across **993** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Toml | 20,691 | 112 | 1,887 | 923 |
-| Rust | 11,676 | 489 | 1,756 | 57 |
+| Rust | 11,680 | 489 | 1,756 | 57 |
 | Svg | 1,823 | 0 | 0 | 8 |
 | Python | 595 | 51 | 100 | 2 |
 | Json | 591 | 0 | 0 | 3 |
@@ -32,7 +32,7 @@ Total: **36,046** lines of code across **993** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.10.3` (2026-11-24)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-11-28
 - **Assets in release**: 9
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **36,046** lines of code across **993** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 46 · **Merged PRs**: 710 · **Open PRs**: 1 · **Closed issues**: 20 · **Open issues**: 6 · **Commits**: 765
+- **Releases**: 46 · **Merged PRs**: 713 · **Open PRs**: 1 · **Closed issues**: 21 · **Open issues**: 5 · **Commits**: 768
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 7 | 48 | 0 | 11 | 1 | 62 |
-| last60d | 2026-09-29 | 8 | 91 | 0 | 11 | 2 | 107 |
-| 90d | 2026-08-30 | 8 | 121 | 0 | 11 | 2 | 137 |
-| last180d | 2026-06-01 | 11 | 171 | 1 | 11 | 2 | 192 |
-| 360d | 2025-12-03 | 22 | 368 | 1 | 15 | 5 | 411 |
-| last720d | 2024-12-08 | 46 | 710 | 1 | 20 | 6 | 765 |
+| 30d | 2026-10-30 | 7 | 46 | 0 | 12 | 0 | 35 |
+| last60d | 2026-09-30 | 8 | 94 | 0 | 12 | 1 | 107 |
+| 90d | 2026-08-31 | 8 | 119 | 0 | 12 | 1 | 133 |
+| last180d | 2026-06-02 | 11 | 174 | 1 | 12 | 1 | 185 |
+| 360d | 2025-12-04 | 22 | 371 | 1 | 16 | 4 | 407 |
+| last720d | 2024-12-09 | 46 | 713 | 1 | 21 | 5 | 768 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for termframe lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:52:01Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:34:56Z._
