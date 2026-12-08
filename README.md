@@ -32,7 +32,7 @@ Total: **36,678** lines of code across **997** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.11.1` (2026-12-06)
-- **Last commit**: 2026-12-06
+- **Last commit**: 2026-12-08
 - **Assets in release**: 9
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **36,678** lines of code across **997** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 47 · **Merged PRs**: 727 · **Open PRs**: 0 · **Closed issues**: 26 · **Open issues**: 5 · **Commits**: 784
+- **Releases**: 47 · **Merged PRs**: 729 · **Open PRs**: 0 · **Closed issues**: 26 · **Open issues**: 5 · **Commits**: 786
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 5 | 38 | 0 | 10 | 0 | 0 |
-| last60d | 2026-10-07 | 9 | 105 | 0 | 17 | 1 | 0 |
-| 90d | 2026-09-07 | 9 | 128 | 0 | 17 | 1 | 0 |
-| last180d | 2026-06-09 | 11 | 181 | 0 | 17 | 1 | 0 |
-| 360d | 2025-12-11 | 23 | 378 | 0 | 21 | 4 | 0 |
-| last720d | 2024-12-16 | 47 | 727 | 0 | 26 | 5 | 784 |
+| 30d | 2026-11-08 | 4 | 40 | 0 | 10 | 0 | 48 |
+| last60d | 2026-10-09 | 9 | 104 | 0 | 17 | 1 | 118 |
+| 90d | 2026-09-09 | 9 | 130 | 0 | 17 | 1 | 145 |
+| last180d | 2026-06-11 | 11 | 183 | 0 | 17 | 1 | 196 |
+| 360d | 2025-12-13 | 23 | 378 | 0 | 21 | 4 | 412 |
+| last720d | 2024-12-18 | 47 | 729 | 0 | 26 | 5 | 786 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for termframe lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T09:01:19Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:28:18Z._
