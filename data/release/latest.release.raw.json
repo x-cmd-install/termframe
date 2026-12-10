@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 7197844,
       "digest": "sha256:192286d4d5b2952089d3bc44e13ecd79b3ee1569b9e46fa218f357ef9474c0d6",
-      "download_count": 10,
+      "download_count": 12,
       "created_at": "2026-12-06T02:10:08Z",
       "updated_at": "2026-12-06T02:10:09Z",
       "browser_download_url": "https://github.com/pamburus/termframe/releases/download/v0.11.1/termframe-linux-x86_64-musl.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 4372611,
       "digest": "sha256:111ea4c5ff94d8226159139dde00812c298bf3cda16c8f259e467b33694b721c",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-06T02:10:09Z",
       "updated_at": "2026-12-06T02:10:10Z",
       "browser_download_url": "https://github.com/pamburus/termframe/releases/download/v0.11.1/termframe-windows.zip"
