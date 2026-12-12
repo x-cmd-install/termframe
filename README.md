@@ -47,12 +47,12 @@ Total: **36,678** lines of code across **997** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 4 | 41 | 4 | 10 | 1 | 49 |
-| last60d | 2026-10-12 | 9 | 101 | 4 | 17 | 2 | 119 |
-| 90d | 2026-09-12 | 9 | 128 | 4 | 17 | 2 | 146 |
-| last180d | 2026-06-14 | 11 | 179 | 4 | 17 | 2 | 197 |
-| 360d | 2025-12-16 | 22 | 370 | 4 | 21 | 5 | 413 |
-| last720d | 2024-12-21 | 47 | 730 | 4 | 26 | 6 | 787 |
+| 30d | 2026-11-12 | 4 | 41 | 4 | 10 | 1 | 49 |
+| last60d | 2026-10-13 | 9 | 101 | 4 | 17 | 2 | 119 |
+| 90d | 2026-09-13 | 9 | 128 | 4 | 17 | 2 | 146 |
+| last180d | 2026-06-15 | 11 | 177 | 4 | 17 | 2 | 197 |
+| 360d | 2025-12-17 | 22 | 370 | 4 | 21 | 5 | 413 |
+| last720d | 2024-12-22 | 47 | 730 | 4 | 26 | 6 | 787 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for termframe lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:53:47Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:37:44Z._
