@@ -32,7 +32,7 @@ x install termframe
 ## 发布
 
 - **最新版本**: `v0.11.1` (2026-12-06)
-- **最近提交**: 2026-12-13
+- **最近提交**: 2026-12-14
 - **Release 含资产**: 9 个
 
 ## 流行度
@@ -41,18 +41,18 @@ x install termframe
 
 ## 累计统计
 
-- **发布数**: 47 · **已合并 PR**: 737 · **开放 PR**: 2 · **已关闭 issue**: 28 · **开放 issue**: 6 · **提交数**: 794
+- **发布数**: 47 · **已合并 PR**: 740 · **开放 PR**: 2 · **已关闭 issue**: 28 · **开放 issue**: 6 · **提交数**: 797
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 4 | 44 | 2 | 10 | 1 | 41 |
-| last60d | 2026-10-14 | 9 | 108 | 2 | 19 | 2 | 113 |
-| 90d | 2026-09-14 | 9 | 130 | 2 | 19 | 2 | 145 |
-| last180d | 2026-06-16 | 11 | 184 | 2 | 19 | 2 | 197 |
-| 360d | 2025-12-18 | 22 | 377 | 2 | 23 | 5 | 413 |
-| last720d | 2024-12-23 | 47 | 737 | 2 | 28 | 6 | 794 |
+| 30d | 2026-11-14 | 3 | 46 | 2 | 10 | 1 | 44 |
+| last60d | 2026-10-15 | 9 | 111 | 2 | 19 | 2 | 116 |
+| 90d | 2026-09-15 | 9 | 133 | 2 | 19 | 2 | 148 |
+| last180d | 2026-06-17 | 11 | 187 | 2 | 19 | 2 | 200 |
+| 360d | 2025-12-19 | 22 | 377 | 2 | 23 | 5 | 416 |
+| last720d | 2024-12-24 | 47 | 740 | 2 | 28 | 6 | 797 |
 
 ## Release 资产
 
@@ -68,14 +68,6 @@ x install termframe
 | [termframe-windows-arm64.zip](https://github.com/pamburus/termframe/releases/download/v0.11.1/termframe-windows-arm64.zip) | 3.9 MiB | `native/win/arm64` |
 | [termframe-windows.zip](https://github.com/pamburus/termframe/releases/download/v0.11.1/termframe-windows.zip) | 4.2 MiB | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/termframe) 上共有 **4** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**1** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `0.11.1` | ✅ latest |
-
 ## 改进这些数据
 
 termframe 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `termframe` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -85,4 +77,4 @@ termframe 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261213.yml` · 2026-12-13T15:03:27Z._
+_数据快照: `data/card/261214.yml` · 2026-12-14T14:57:36Z._

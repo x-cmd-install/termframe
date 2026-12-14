@@ -32,7 +32,7 @@ Total: **44,048** lines of code across **1332** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.11.1` (2026-12-06)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-14
 - **Assets in release**: 9
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **44,048** lines of code across **1332** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 47 · **Merged PRs**: 737 · **Open PRs**: 2 · **Closed issues**: 28 · **Open issues**: 6 · **Commits**: 794
+- **Releases**: 47 · **Merged PRs**: 740 · **Open PRs**: 2 · **Closed issues**: 28 · **Open issues**: 6 · **Commits**: 797
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 4 | 44 | 2 | 10 | 1 | 41 |
-| last60d | 2026-10-14 | 9 | 108 | 2 | 19 | 2 | 113 |
-| 90d | 2026-09-14 | 9 | 130 | 2 | 19 | 2 | 145 |
-| last180d | 2026-06-16 | 11 | 184 | 2 | 19 | 2 | 197 |
-| 360d | 2025-12-18 | 22 | 377 | 2 | 23 | 5 | 413 |
-| last720d | 2024-12-23 | 47 | 737 | 2 | 28 | 6 | 794 |
+| 30d | 2026-11-14 | 3 | 46 | 2 | 10 | 1 | 44 |
+| last60d | 2026-10-15 | 9 | 111 | 2 | 19 | 2 | 116 |
+| 90d | 2026-09-15 | 9 | 133 | 2 | 19 | 2 | 148 |
+| last180d | 2026-06-17 | 11 | 187 | 2 | 19 | 2 | 200 |
+| 360d | 2025-12-19 | 22 | 377 | 2 | 23 | 5 | 416 |
+| last720d | 2024-12-24 | 47 | 740 | 2 | 28 | 6 | 797 |
 
 ## Release assets
 
@@ -68,14 +68,6 @@ Total: **44,048** lines of code across **1332** files in the top 5 languages.
 | [termframe-windows-arm64.zip](https://github.com/pamburus/termframe/releases/download/v0.11.1/termframe-windows-arm64.zip) | 3.9 MiB | `native/win/arm64` |
 | [termframe-windows.zip](https://github.com/pamburus/termframe/releases/download/v0.11.1/termframe-windows.zip) | 4.2 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **4** distros on [repology.org](https://repology.org/project/termframe). **2** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.11.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for termframe lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `termframe` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -85,4 +77,4 @@ Install metadata for termframe lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T15:03:27Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:57:35Z._
