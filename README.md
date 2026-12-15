@@ -14,14 +14,14 @@ x install termframe
 
 ## Code insight
 
-Total: **44,048** lines of code across **1332** files in the top 5 languages.
+Total: **45,081** lines of code across **1339** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Toml | 28,087 | 112 | 2,567 | 1258 |
-| Rust | 12,197 | 499 | 1,804 | 61 |
+| Toml | 28,153 | 112 | 2,573 | 1261 |
+| Rust | 12,717 | 502 | 1,868 | 61 |
 | Svg | 1,823 | 0 | 0 | 8 |
-| Python | 595 | 51 | 100 | 2 |
+| Python | 1,027 | 76 | 194 | 6 |
 | Json | 591 | 0 | 0 | 3 |
 
 ## Source
@@ -31,42 +31,42 @@ Total: **44,048** lines of code across **1332** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.11.1` (2026-12-06)
-- **Last commit**: 2026-12-14
+- **Latest**: `v0.11.2` (2026-12-14)
+- **Last commit**: 2026-12-15
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 148 · **Forks**: 4 · **Open issues**: 34 · **Contributors**: 6
+- **Stars**: 148 · **Forks**: 4 · **Open issues**: 42 · **Contributors**: 7
 
 ## Totals (cumulative)
 
-- **Releases**: 47 · **Merged PRs**: 740 · **Open PRs**: 2 · **Closed issues**: 28 · **Open issues**: 6 · **Commits**: 797
+- **Releases**: 48 · **Merged PRs**: 749 · **Open PRs**: 2 · **Closed issues**: 35 · **Open issues**: 7 · **Commits**: 808
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 3 | 46 | 2 | 10 | 1 | 44 |
-| last60d | 2026-10-15 | 9 | 111 | 2 | 19 | 2 | 116 |
-| 90d | 2026-09-15 | 9 | 133 | 2 | 19 | 2 | 148 |
-| last180d | 2026-06-17 | 11 | 187 | 2 | 19 | 2 | 200 |
-| 360d | 2025-12-19 | 22 | 377 | 2 | 23 | 5 | 416 |
-| last720d | 2024-12-24 | 47 | 740 | 2 | 28 | 6 | 797 |
+| 30d | 2026-11-15 | 4 | 54 | 2 | 17 | 2 | 55 |
+| last60d | 2026-10-16 | 10 | 116 | 2 | 26 | 3 | 127 |
+| 90d | 2026-09-16 | 10 | 142 | 2 | 26 | 3 | 159 |
+| last180d | 2026-06-18 | 12 | 196 | 2 | 26 | 3 | 211 |
+| 360d | 2025-12-20 | 23 | 386 | 2 | 30 | 6 | 427 |
+| last720d | 2024-12-25 | 48 | 749 | 2 | 35 | 7 | 808 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [termframe-linux-arm64-gnu.tar.gz](https://github.com/pamburus/termframe/releases/download/v0.11.1/termframe-linux-arm64-gnu.tar.gz) | 6.5 MiB | `native/linux/arm64/glibc` |
-| [termframe-linux-arm64-musl.tar.gz](https://github.com/pamburus/termframe/releases/download/v0.11.1/termframe-linux-arm64-musl.tar.gz) | 6.6 MiB | `native/linux/arm64/musl` |
-| [termframe-linux-x86_64-gnu.tar.gz](https://github.com/pamburus/termframe/releases/download/v0.11.1/termframe-linux-x86_64-gnu.tar.gz) | 6.9 MiB | `native/linux/x64/glibc` |
-| [termframe-linux-x86_64-musl.tar.gz](https://github.com/pamburus/termframe/releases/download/v0.11.1/termframe-linux-x86_64-musl.tar.gz) | 6.9 MiB | `native/linux/x64/musl` |
-| [termframe-macos-arm64.tar.gz](https://github.com/pamburus/termframe/releases/download/v0.11.1/termframe-macos-arm64.tar.gz) | 5.1 MiB | `native/darwin/arm64` |
-| [termframe-macos-x86_64.tar.gz](https://github.com/pamburus/termframe/releases/download/v0.11.1/termframe-macos-x86_64.tar.gz) | 5.5 MiB | `native/darwin/x64` |
-| [termframe-macos.tar.gz](https://github.com/pamburus/termframe/releases/download/v0.11.1/termframe-macos.tar.gz) | 10.5 MiB | `native/darwin/x64` |
-| [termframe-windows-arm64.zip](https://github.com/pamburus/termframe/releases/download/v0.11.1/termframe-windows-arm64.zip) | 3.9 MiB | `native/win/arm64` |
-| [termframe-windows.zip](https://github.com/pamburus/termframe/releases/download/v0.11.1/termframe-windows.zip) | 4.2 MiB | `native/win/x64` |
+| [termframe-linux-arm64-gnu.tar.gz](https://github.com/pamburus/termframe/releases/download/v0.11.2/termframe-linux-arm64-gnu.tar.gz) | 6.6 MiB | `native/linux/arm64/glibc` |
+| [termframe-linux-arm64-musl.tar.gz](https://github.com/pamburus/termframe/releases/download/v0.11.2/termframe-linux-arm64-musl.tar.gz) | 6.6 MiB | `native/linux/arm64/musl` |
+| [termframe-linux-x86_64-gnu.tar.gz](https://github.com/pamburus/termframe/releases/download/v0.11.2/termframe-linux-x86_64-gnu.tar.gz) | 7.0 MiB | `native/linux/x64/glibc` |
+| [termframe-linux-x86_64-musl.tar.gz](https://github.com/pamburus/termframe/releases/download/v0.11.2/termframe-linux-x86_64-musl.tar.gz) | 6.9 MiB | `native/linux/x64/musl` |
+| [termframe-macos-arm64.tar.gz](https://github.com/pamburus/termframe/releases/download/v0.11.2/termframe-macos-arm64.tar.gz) | 5.1 MiB | `native/darwin/arm64` |
+| [termframe-macos-x86_64.tar.gz](https://github.com/pamburus/termframe/releases/download/v0.11.2/termframe-macos-x86_64.tar.gz) | 5.5 MiB | `native/darwin/x64` |
+| [termframe-macos.tar.gz](https://github.com/pamburus/termframe/releases/download/v0.11.2/termframe-macos.tar.gz) | 10.6 MiB | `native/darwin/x64` |
+| [termframe-windows-arm64.zip](https://github.com/pamburus/termframe/releases/download/v0.11.2/termframe-windows-arm64.zip) | 4.0 MiB | `native/win/arm64` |
+| [termframe-windows.zip](https://github.com/pamburus/termframe/releases/download/v0.11.2/termframe-windows.zip) | 4.2 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -77,4 +77,4 @@ Install metadata for termframe lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:57:35Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:36:29Z._
