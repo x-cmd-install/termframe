@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 6880407,
       "digest": "sha256:a534349b2529db93fbffb71bc9aa044bf359a6a491454d9a2e0a8ddb093e29cc",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-14T23:40:54Z",
       "updated_at": "2026-12-14T23:40:54Z",
       "browser_download_url": "https://github.com/pamburus/termframe/releases/download/v0.11.2/termframe-linux-arm64-gnu.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 6967519,
       "digest": "sha256:81da44511856e7a8b888574dc9b1793a4e0823cee32a4d72f60b88d48597e04a",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-12-14T23:40:54Z",
       "updated_at": "2026-12-14T23:40:54Z",
       "browser_download_url": "https://github.com/pamburus/termframe/releases/download/v0.11.2/termframe-linux-arm64-musl.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 7292234,
       "digest": "sha256:9912328a3994667784a26e20b935beacc1a5332c3ff1675889def94f342f8a68",
-      "download_count": 10,
+      "download_count": 14,
       "created_at": "2026-12-14T23:40:54Z",
       "updated_at": "2026-12-14T23:40:54Z",
       "browser_download_url": "https://github.com/pamburus/termframe/releases/download/v0.11.2/termframe-linux-x86_64-gnu.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 7263268,
       "digest": "sha256:a7a75ca4288d318fd073b807186324b6e6b6c42c0909e3513451c5c18d0f9fc7",
-      "download_count": 9,
+      "download_count": 13,
       "created_at": "2026-12-14T23:40:54Z",
       "updated_at": "2026-12-14T23:40:54Z",
       "browser_download_url": "https://github.com/pamburus/termframe/releases/download/v0.11.2/termframe-linux-x86_64-musl.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 4429340,
       "digest": "sha256:0649bd4c6f332f7905c4ec26882f1a346e39a00bca07ee80f9ac4e2f46b6e20c",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-14T23:40:55Z",
       "updated_at": "2026-12-14T23:40:55Z",
       "browser_download_url": "https://github.com/pamburus/termframe/releases/download/v0.11.2/termframe-windows.zip"
