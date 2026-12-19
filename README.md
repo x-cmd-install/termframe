@@ -14,15 +14,15 @@ x install termframe
 
 ## Code insight
 
-Total: **46,920** lines of code across **1351** files in the top 5 languages.
+Total: **49,830** lines of code across **1401** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Toml | 28,156 | 115 | 2,574 | 1261 |
-| Rust | 13,464 | 517 | 1,941 | 69 |
-| Svg | 2,968 | 0 | 0 | 12 |
+| Toml | 29,309 | 124 | 2,687 | 1310 |
+| Rust | 14,697 | 541 | 2,004 | 70 |
+| Svg | 3,400 | 0 | 0 | 12 |
 | Python | 1,027 | 76 | 194 | 6 |
-| Json | 596 | 0 | 0 | 3 |
+| Json | 607 | 0 | 0 | 3 |
 
 ## Source
 
@@ -32,27 +32,27 @@ Total: **46,920** lines of code across **1351** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.11.2` (2026-12-14)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-19
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 148 · **Forks**: 4 · **Open issues**: 69 · **Contributors**: 7
+- **Stars**: 148 · **Forks**: 4 · **Open issues**: 80 · **Contributors**: 7
 
 ## Totals (cumulative)
 
-- **Releases**: 48 · **Merged PRs**: 759 · **Open PRs**: 2 · **Closed issues**: 44 · **Open issues**: 25 · **Commits**: 818
+- **Releases**: 48 · **Merged PRs**: 766 · **Open PRs**: 2 · **Closed issues**: 51 · **Open issues**: 29 · **Commits**: 825
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 4 | 60 | 2 | 25 | 21 | 65 |
-| last60d | 2026-10-19 | 10 | 117 | 2 | 34 | 21 | 137 |
-| 90d | 2026-09-19 | 10 | 149 | 2 | 34 | 22 | 169 |
-| last180d | 2026-06-21 | 12 | 202 | 2 | 34 | 22 | 221 |
-| 360d | 2025-12-23 | 23 | 392 | 2 | 39 | 24 | 437 |
-| last720d | 2024-12-28 | 48 | 759 | 2 | 44 | 25 | 818 |
+| 30d | 2026-11-19 | 3 | 66 | 2 | 32 | 25 | 72 |
+| last60d | 2026-10-20 | 10 | 124 | 2 | 41 | 25 | 144 |
+| 90d | 2026-09-20 | 10 | 156 | 2 | 41 | 26 | 176 |
+| last180d | 2026-06-22 | 12 | 206 | 2 | 41 | 26 | 228 |
+| 360d | 2025-12-24 | 23 | 399 | 2 | 46 | 28 | 444 |
+| last720d | 2024-12-29 | 48 | 766 | 2 | 51 | 29 | 825 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for termframe lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:00:31Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:17:07Z._
