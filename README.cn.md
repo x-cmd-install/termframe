@@ -14,15 +14,15 @@ x install termframe
 
 ## 代码洞察
 
-合计: **59,827** 行代码（覆盖前 5 种语言、共 **1471** 个文件）。
+合计: **64,415** 行代码（覆盖前 5 种语言、共 **1532** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Toml | 29,409 | 135 | 2,709 | 1312 |
-| Rust | 23,502 | 671 | 2,936 | 135 |
+| Toml | 29,446 | 135 | 2,716 | 1315 |
+| Rust | 25,440 | 688 | 3,099 | 171 |
 | Svg | 3,436 | 0 | 0 | 12 |
-| Json | 1,350 | 0 | 0 | 3 |
-| Python | 1,220 | 88 | 230 | 9 |
+| Python | 2,712 | 113 | 388 | 19 |
+| Yaml | 1,455 | 18 | 0 | 15 |
 
 ## 源代码
 
@@ -31,42 +31,42 @@ x install termframe
 
 ## 发布
 
-- **最新版本**: `v0.11.2` (2026-12-14)
+- **最新版本**: `v0.12.0` (2026-12-20)
 - **最近提交**: 2026-12-20
 - **Release 含资产**: 9 个
 
 ## 流行度
 
-- **Star**: 148 · **Fork**: 4 · **开放 issue**: 123 · **贡献者**: 7
+- **Star**: 148 · **Fork**: 4 · **开放 issue**: 145 · **贡献者**: 7
 
 ## 累计统计
 
-- **发布数**: 48 · **已合并 PR**: 812 · **开放 PR**: 1 · **已关闭 issue**: 83 · **开放 issue**: 40 · **提交数**: 871
+- **发布数**: 49 · **已合并 PR**: 846 · **开放 PR**: 1 · **已关闭 issue**: 102 · **开放 issue**: 43 · **提交数**: 907
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 3 | 110 | 1 | 63 | 37 | 108 |
-| last60d | 2026-10-21 | 10 | 170 | 1 | 72 | 37 | 168 |
-| 90d | 2026-09-21 | 10 | 197 | 1 | 72 | 38 | 215 |
-| last180d | 2026-06-23 | 12 | 252 | 1 | 72 | 38 | 265 |
-| 360d | 2025-12-25 | 23 | 445 | 1 | 78 | 39 | 482 |
-| last720d | 2024-12-30 | 48 | 812 | 1 | 83 | 40 | 871 |
+| 30d | 2026-11-21 | 4 | 144 | 1 | 82 | 40 | 144 |
+| last60d | 2026-10-22 | 11 | 204 | 1 | 91 | 40 | 204 |
+| 90d | 2026-09-22 | 11 | 231 | 1 | 91 | 41 | 251 |
+| last180d | 2026-06-24 | 12 | 286 | 1 | 91 | 41 | 301 |
+| 360d | 2025-12-26 | 24 | 474 | 1 | 97 | 42 | 518 |
+| last720d | 2024-12-31 | 49 | 846 | 1 | 102 | 43 | 907 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [termframe-linux-arm64-gnu.tar.gz](https://github.com/pamburus/termframe/releases/download/v0.11.2/termframe-linux-arm64-gnu.tar.gz) | 6.6 MiB | `native/linux/arm64/glibc` |
-| [termframe-linux-arm64-musl.tar.gz](https://github.com/pamburus/termframe/releases/download/v0.11.2/termframe-linux-arm64-musl.tar.gz) | 6.6 MiB | `native/linux/arm64/musl` |
-| [termframe-linux-x86_64-gnu.tar.gz](https://github.com/pamburus/termframe/releases/download/v0.11.2/termframe-linux-x86_64-gnu.tar.gz) | 7.0 MiB | `native/linux/x64/glibc` |
-| [termframe-linux-x86_64-musl.tar.gz](https://github.com/pamburus/termframe/releases/download/v0.11.2/termframe-linux-x86_64-musl.tar.gz) | 6.9 MiB | `native/linux/x64/musl` |
-| [termframe-macos-arm64.tar.gz](https://github.com/pamburus/termframe/releases/download/v0.11.2/termframe-macos-arm64.tar.gz) | 5.1 MiB | `native/darwin/arm64` |
-| [termframe-macos-x86_64.tar.gz](https://github.com/pamburus/termframe/releases/download/v0.11.2/termframe-macos-x86_64.tar.gz) | 5.5 MiB | `native/darwin/x64` |
-| [termframe-macos.tar.gz](https://github.com/pamburus/termframe/releases/download/v0.11.2/termframe-macos.tar.gz) | 10.6 MiB | `native/darwin/x64` |
-| [termframe-windows-arm64.zip](https://github.com/pamburus/termframe/releases/download/v0.11.2/termframe-windows-arm64.zip) | 4.0 MiB | `native/win/arm64` |
-| [termframe-windows.zip](https://github.com/pamburus/termframe/releases/download/v0.11.2/termframe-windows.zip) | 4.2 MiB | `native/win/x64` |
+| [termframe-linux-arm64-gnu.tar.gz](https://github.com/pamburus/termframe/releases/download/v0.12.0/termframe-linux-arm64-gnu.tar.gz) | 7.5 MiB | `native/linux/arm64/glibc` |
+| [termframe-linux-arm64-musl.tar.gz](https://github.com/pamburus/termframe/releases/download/v0.12.0/termframe-linux-arm64-musl.tar.gz) | 7.6 MiB | `native/linux/arm64/musl` |
+| [termframe-linux-x86_64-gnu.tar.gz](https://github.com/pamburus/termframe/releases/download/v0.12.0/termframe-linux-x86_64-gnu.tar.gz) | 8.0 MiB | `native/linux/x64/glibc` |
+| [termframe-linux-x86_64-musl.tar.gz](https://github.com/pamburus/termframe/releases/download/v0.12.0/termframe-linux-x86_64-musl.tar.gz) | 7.9 MiB | `native/linux/x64/musl` |
+| [termframe-macos-arm64.tar.gz](https://github.com/pamburus/termframe/releases/download/v0.12.0/termframe-macos-arm64.tar.gz) | 6.0 MiB | `native/darwin/arm64` |
+| [termframe-macos-x86_64.tar.gz](https://github.com/pamburus/termframe/releases/download/v0.12.0/termframe-macos-x86_64.tar.gz) | 6.6 MiB | `native/darwin/x64` |
+| [termframe-macos.tar.gz](https://github.com/pamburus/termframe/releases/download/v0.12.0/termframe-macos.tar.gz) | 12.6 MiB | `native/darwin/x64` |
+| [termframe-windows-arm64.zip](https://github.com/pamburus/termframe/releases/download/v0.12.0/termframe-windows-arm64.zip) | 4.2 MiB | `native/win/arm64` |
+| [termframe-windows.zip](https://github.com/pamburus/termframe/releases/download/v0.12.0/termframe-windows.zip) | 4.5 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -77,4 +77,4 @@ termframe 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261220.yml` · 2026-12-20T05:53:54Z._
+_数据快照: `data/card/261221.yml` · 2026-12-21T06:31:57Z._
