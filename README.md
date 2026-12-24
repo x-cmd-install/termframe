@@ -32,7 +32,7 @@ Total: **64,415** lines of code across **1532** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.12.0` (2026-12-20)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-23
 - **Assets in release**: 9
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **64,415** lines of code across **1532** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 49 · **Merged PRs**: 847 · **Open PRs**: 1 · **Closed issues**: 102 · **Open issues**: 43 · **Commits**: 908
+- **Releases**: 49 · **Merged PRs**: 848 · **Open PRs**: 1 · **Closed issues**: 102 · **Open issues**: 43 · **Commits**: 909
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 4 | 141 | 1 | 82 | 40 | 145 |
-| last60d | 2026-10-24 | 11 | 185 | 1 | 91 | 40 | 205 |
-| 90d | 2026-09-24 | 11 | 232 | 1 | 91 | 41 | 252 |
-| last180d | 2026-06-26 | 12 | 283 | 1 | 91 | 41 | 302 |
-| 360d | 2025-12-28 | 23 | 475 | 1 | 97 | 42 | 519 |
-| last720d | 2025-01-02 | 49 | 847 | 1 | 102 | 43 | 908 |
+| 30d | 2026-11-24 | 4 | 140 | 1 | 79 | 40 | 146 |
+| last60d | 2026-10-25 | 10 | 186 | 1 | 91 | 40 | 206 |
+| 90d | 2026-09-25 | 11 | 230 | 1 | 91 | 41 | 253 |
+| last180d | 2026-06-27 | 12 | 284 | 1 | 91 | 41 | 303 |
+| 360d | 2025-12-29 | 23 | 475 | 1 | 97 | 42 | 520 |
+| last720d | 2025-01-03 | 49 | 848 | 1 | 102 | 43 | 909 |
 
 ## Release assets
 
@@ -70,7 +70,7 @@ Total: **64,415** lines of code across **1532** files in the top 5 languages.
 
 ## Distribution status
 
-Reported by **4** distros on [repology.org](https://repology.org/project/termframe). **2** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
+Reported by **6** distros on [repology.org](https://repology.org/project/termframe). **3** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -85,4 +85,4 @@ Install metadata for termframe lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T07:07:01Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:50:26Z._
