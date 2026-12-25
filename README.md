@@ -32,7 +32,7 @@ Total: **64,415** lines of code across **1532** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.12.0` (2026-12-20)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-24
 - **Assets in release**: 9
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **64,415** lines of code across **1532** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 49 · **Merged PRs**: 848 · **Open PRs**: 1 · **Closed issues**: 102 · **Open issues**: 43 · **Commits**: 909
+- **Releases**: 49 · **Merged PRs**: 849 · **Open PRs**: 1 · **Closed issues**: 102 · **Open issues**: 43 · **Commits**: 910
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 4 | 140 | 1 | 79 | 40 | 146 |
-| last60d | 2026-10-25 | 10 | 186 | 1 | 91 | 40 | 206 |
-| 90d | 2026-09-25 | 11 | 230 | 1 | 91 | 41 | 253 |
-| last180d | 2026-06-27 | 12 | 284 | 1 | 91 | 41 | 303 |
-| 360d | 2025-12-29 | 23 | 475 | 1 | 97 | 42 | 520 |
-| last720d | 2025-01-03 | 49 | 848 | 1 | 102 | 43 | 909 |
+| 30d | 2026-11-25 | 3 | 141 | 1 | 79 | 40 | 147 |
+| last60d | 2026-10-26 | 10 | 187 | 1 | 91 | 40 | 207 |
+| 90d | 2026-09-26 | 11 | 231 | 1 | 91 | 41 | 254 |
+| last180d | 2026-06-28 | 12 | 285 | 1 | 91 | 41 | 304 |
+| 360d | 2025-12-30 | 23 | 476 | 1 | 97 | 42 | 521 |
+| last720d | 2025-01-04 | 49 | 849 | 1 | 102 | 43 | 910 |
 
 ## Release assets
 
@@ -74,7 +74,7 @@ Reported by **6** distros on [repology.org](https://repology.org/project/termfra
 
 | Distro | Version | Status |
 |--------|---------|--------|
-| Homebrew | `0.12.0` | ✅ latest |
+| Homebrew | `HEAD` | 🔄 rolling |
 
 ## Improve this data
 
@@ -85,4 +85,4 @@ Install metadata for termframe lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:50:26Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:13:42Z._
