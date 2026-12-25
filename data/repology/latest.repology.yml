@@ -1,3 +1,10 @@
+- repo: homebrew
+  srcname: termframe
+  visiblename: termframe
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Terminal output SVG screenshot tool
 - repo: aur
   srcname: termframe
   binname: termframe
@@ -28,13 +35,6 @@
   version: 0.12.0
   origversion: null
   status: newest
-  summary: Terminal output SVG screenshot tool
-- repo: homebrew
-  srcname: termframe
-  visiblename: termframe
-  version: HEAD
-  origversion: null
-  status: rolling
   summary: Terminal output SVG screenshot tool
 - repo: vaur
   srcname: termframe
