@@ -1,10 +1,3 @@
-- repo: homebrew
-  srcname: termframe
-  visiblename: termframe
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Terminal output SVG screenshot tool
 - repo: aur
   srcname: termframe
   binname: termframe
@@ -21,8 +14,8 @@
   srcname: termframe-bin
   binname: termframe-bin
   visiblename: termframe-bin
-  version: 0.12.0
-  origversion: 0.12.0-1
+  version: 0.13.0
+  origversion: 0.13.0-1
   status: newest
   summary: Convert terminal output into an SVG file
   maintainers:
@@ -32,9 +25,16 @@
 - repo: homebrew
   srcname: termframe
   visiblename: termframe
-  version: 0.12.0
+  version: 0.12.1
   origversion: null
-  status: newest
+  status: outdated
+  summary: Terminal output SVG screenshot tool
+- repo: homebrew
+  srcname: termframe
+  visiblename: termframe
+  version: HEAD
+  origversion: null
+  status: rolling
   summary: Terminal output SVG screenshot tool
 - repo: vaur
   srcname: termframe
@@ -52,8 +52,8 @@
   srcname: termframe-bin
   binname: termframe-bin
   visiblename: termframe-bin
-  version: 0.12.0
-  origversion: 0.12.0-1
+  version: 0.13.0
+  origversion: 0.13.0-1
   status: newest
   summary: Convert terminal output into an SVG file
   maintainers:
