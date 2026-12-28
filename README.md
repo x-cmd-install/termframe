@@ -14,14 +14,14 @@ x install termframe
 
 ## Code insight
 
-Total: **92,540** lines of code across **1593** files in the top 5 languages.
+Total: **93,871** lines of code across **1610** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 31,243 | 740 | 3,438 | 190 |
-| Toml | 30,166 | 135 | 2,787 | 1346 |
-| Svg | 23,780 | 3 | 0 | 15 |
-| Python | 3,444 | 140 | 498 | 27 |
+| Rust | 31,579 | 747 | 3,441 | 194 |
+| Toml | 30,061 | 136 | 2,792 | 1347 |
+| Svg | 23,768 | 3 | 0 | 15 |
+| Python | 4,496 | 206 | 657 | 39 |
 | Yaml | 1,455 | 18 | 0 | 15 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **92,540** lines of code across **1593** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.13.0` (2026-12-26)
-- **Last commit**: 2026-12-27
+- **Last commit**: 2026-12-28
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 148 · **Forks**: 4 · **Open issues**: 161 · **Contributors**: 7
+- **Stars**: 148 · **Forks**: 4 · **Open issues**: 167 · **Contributors**: 7
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 871 · **Open PRs**: 1 · **Closed issues**: 118 · **Open issues**: 43 · **Commits**: 938
+- **Releases**: 52 · **Merged PRs**: 894 · **Open PRs**: 1 · **Closed issues**: 137 · **Open issues**: 30 · **Commits**: 961
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 6 | 161 | 1 | 95 | 40 | 167 |
-| last60d | 2026-10-28 | 13 | 209 | 1 | 107 | 40 | 214 |
-| 90d | 2026-09-28 | 14 | 252 | 1 | 107 | 41 | 277 |
-| last180d | 2026-06-30 | 15 | 304 | 1 | 107 | 41 | 332 |
-| 360d | 2026-01-01 | 26 | 498 | 1 | 113 | 42 | 545 |
-| last720d | 2025-01-06 | 52 | 871 | 1 | 118 | 43 | 938 |
+| 30d | 2026-11-28 | 6 | 181 | 1 | 114 | 27 | 190 |
+| last60d | 2026-10-29 | 13 | 232 | 1 | 126 | 27 | 237 |
+| 90d | 2026-09-29 | 14 | 275 | 1 | 126 | 28 | 300 |
+| last180d | 2026-07-01 | 15 | 327 | 1 | 126 | 28 | 355 |
+| 360d | 2026-01-02 | 26 | 518 | 1 | 132 | 29 | 568 |
+| last720d | 2025-01-07 | 52 | 894 | 1 | 137 | 30 | 961 |
 
 ## Release assets
 
@@ -69,14 +69,6 @@ Total: **92,540** lines of code across **1593** files in the top 5 languages.
 | [termframe-windows-arm64.zip](https://github.com/pamburus/termframe/releases/download/v0.13.0/termframe-windows-arm64.zip) | 5.6 MiB | `native/win/arm64` |
 | [termframe-windows.zip](https://github.com/pamburus/termframe/releases/download/v0.13.0/termframe-windows.zip) | 6.0 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **6** distros on [repology.org](https://repology.org/project/termframe). **2** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.12.1` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for termframe lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `termframe` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -86,4 +78,4 @@ Install metadata for termframe lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:54:47Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:37:13Z._
