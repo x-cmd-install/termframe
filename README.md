@@ -14,15 +14,15 @@ x install termframe
 
 ## Code insight
 
-Total: **96,006** lines of code across **1605** files in the top 5 languages.
+Total: **96,336** lines of code across **1607** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 32,005 | 755 | 3,474 | 195 |
-| Toml | 30,047 | 126 | 2,792 | 1347 |
+| Rust | 32,320 | 780 | 3,497 | 197 |
+| Toml | 30,049 | 127 | 2,793 | 1347 |
 | Svg | 23,768 | 3 | 0 | 15 |
 | Python | 5,824 | 300 | 820 | 44 |
-| Json | 1,664 | 0 | 0 | 4 |
+| Json | 1,677 | 0 | 0 | 4 |
 
 ## Source
 
@@ -42,18 +42,18 @@ Total: **96,006** lines of code across **1605** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 908 · **Open PRs**: 2 · **Closed issues**: 147 · **Open issues**: 21 · **Commits**: 975
+- **Releases**: 52 · **Merged PRs**: 911 · **Open PRs**: 2 · **Closed issues**: 148 · **Open issues**: 20 · **Commits**: 978
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 6 | 193 | 2 | 124 | 18 | 0 |
-| last60d | 2026-10-30 | 13 | 241 | 2 | 136 | 18 | 0 |
-| 90d | 2026-09-30 | 14 | 289 | 2 | 136 | 19 | 0 |
-| last180d | 2026-07-02 | 15 | 341 | 2 | 136 | 19 | 0 |
-| 360d | 2026-01-03 | 26 | 532 | 2 | 142 | 20 | 0 |
-| last720d | 2025-01-08 | 52 | 908 | 2 | 147 | 21 | 975 |
+| 30d | 2026-11-30 | 6 | 196 | 2 | 125 | 17 | 207 |
+| last60d | 2026-10-31 | 13 | 238 | 2 | 137 | 17 | 254 |
+| 90d | 2026-10-01 | 14 | 292 | 2 | 137 | 18 | 317 |
+| last180d | 2026-07-03 | 15 | 338 | 2 | 137 | 18 | 372 |
+| 360d | 2026-01-04 | 26 | 535 | 2 | 143 | 19 | 585 |
+| last720d | 2025-01-09 | 52 | 911 | 2 | 148 | 20 | 978 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for termframe lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T08:14:38Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:24:07Z._
